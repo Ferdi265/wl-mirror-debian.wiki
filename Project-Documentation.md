@@ -32,3 +32,15 @@ expected to be signed by the user using `debsign`.
 ## Building on non-Debian
 
 use the build scripts from my [debian-docker-buildscripts](https://github.com/Ferdi265/debian-docker-buildscripts/tree/main) repo
+
+## Tag Structure
+
+This repo contains tags of the format `v{UPSTREAM_VERSION}` for the first
+commit that updates the Debian package to that specific version. Once a
+specific version of `wl-mirror` is uploaded to the Debian archives I will
+additionally tag the corresponding commit with `debian/{DEBIAN_VERSION}`.
+
+Extracting a `.debian.tar.xz` archive at the corresponding `debian/` tagged
+commit should result in no diffs.
+
+Extracting a `.orig.tar.gz` archive should result in a buildable Debian source package tree.
