@@ -15,10 +15,7 @@ that breaks the wl-mirror man page.
 - run  
 ```sh
 origtargz -u
-gbp buildpackage \
-    --git-debian-branch=main \
-    --git-ignore-new \
-    --git-builder="debuild -i -I -us -uc"
+debuild -i -I -us -uc
 ```
 
 Environment variables such as `DEBFULLNAME` and `DEBEMAIL` are expected to be
