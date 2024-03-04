@@ -19,8 +19,7 @@ debuild -i -I -us -uc
 ```
 
 Environment variables such as `DEBFULLNAME` and `DEBEMAIL` are expected to be
-already set by the user. Set `VERSION` to override the `wl-mirror` release to
-be downloaded before building.
+already set by the user.
 
 After building, the parent folder will contain the built package (including `.dsc`,
 `.changes`, `.build`, `.deb`, etc). The package is built unsigned and is
